@@ -3,13 +3,16 @@
 import { cn } from "@/lib/utils"
 import { motion } from "framer-motion"
 
-interface ButtonProps
-  extends Omit<React.ButtonHTMLAttributes<HTMLButtonElement>, "onDrag"> {
+interface ButtonProps {
+  children?: React.ReactNode
+  className?: string
   variant?: "primary" | "secondary" | "outline" | "ghost" | "danger"
   size?: "sm" | "md" | "lg"
   isLoading?: boolean
+  disabled?: boolean
+  type?: "button" | "submit" | "reset"
+  onClick?: React.MouseEventHandler<HTMLButtonElement>
 }
-
 export function Button({
   children,
   className,
