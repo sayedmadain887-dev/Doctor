@@ -5,10 +5,10 @@ import { motion } from "framer-motion"
 import { mockServices } from "@/data/mock"
 import { Card } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
-import { Stethoscope, Baby, Syringe, TrendingUp, Apple, Siren, Wind, Lungs, Brain, ClipboardCheck, ChevronLeft } from "lucide-react"
+import { Stethoscope, Baby, Syringe, TrendingUp, Apple, Siren, Wind, Brain, ClipboardCheck, ChevronLeft } from "lucide-react"
 
 const iconMap: Record<string, any> = {
-  Stethoscope, Baby, Syringe, TrendingUp, Apple, Siren, Wind, Lungs, Brain, ClipboardCheck
+  Stethoscope, Baby, Syringe, TrendingUp, Apple, Siren, Wind, Brain, ClipboardCheck
 }
 
 export default function ServicesPage() {
