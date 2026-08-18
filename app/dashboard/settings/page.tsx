@@ -58,12 +58,12 @@ export default function SettingsPage() {
                     {"toggle" in item ? (
                       <button
                         onClick={() => item.label === "الوضع الداكن" && setTheme(theme === "dark" ? "light" : "dark")}
-                        className={`w-12 h-6 rounded-full transition-colors relative ${
-                          item.checked ? "bg-medical-600" : "bg-navy-200"
-                        }`}
+                 className={`w-12 h-6 rounded-full transition-colors relative ${
+          ("checked" in item && item.checked) ? "bg-medical-600" : "bg-navy-200"
+                }`}                        
                       >
                         <div className={`w-5 h-5 bg-white rounded-full absolute top-0.5 transition-all ${
-                          item.checked ? "left-0.5" : "right-0.5"
+                        (  "checked" in item && item.checked) ? "left-0.5" : "right-0.5"
                         }`} />
                       </button>
                     ) : (
